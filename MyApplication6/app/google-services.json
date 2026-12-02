@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "736630337721",
+    "project_id": "mog-isa",
+    "storage_bucket": "mog-isa.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:736630337721:android:0746bfd80c2b0762936b68",
+        "android_client_info": {
+          "package_name": "com.example.myapplication"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBNrUf9esUBpYugaKHXdvfykrfiC6QUjYE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
