@@ -1,4 +1,4 @@
-# Market of Goa (M.O.G)
+# Market of Goa (M.O.G) (Seller's Side)
 
 Native Android app (Java) for food sellers in Goa to manage their products and showcase featured items.
 Built with Firebase Authentication, Cloud Firestore and RecyclerView.
