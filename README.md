@@ -2,7 +2,7 @@
 
 Native Android app (Java) that lets food sellers in Goa list their products and showcase featured items.
 It is the seller side of Market of Goa. The buyer side is a React Native app,
-[Market of Goa – Buyer App](https://github.com/Karan-codes67/M.O.G-Market-Of-Goa-.BuyerSide), and both share one Firebase backend.
+[Market of Goa – Buyer App](https://github.com/Karan-codes67/M.O.G-Market-Of-Goa-.BuyerSide.), and both share one Firebase backend.
 
 ## Features
 - Seller registration and login with a required username
