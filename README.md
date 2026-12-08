@@ -15,8 +15,7 @@ It is the seller side of Market of Goa. The buyer side is a React Native app,
 ## Screenshots
 | Login | Dashboard | My Products | Featured |
 |---|---|---|---|
-| <img src="screenshots/login.png" width="180"> | <img src="screenshots/dashboard.png" width="180"> | <img src="screenshots/my-products.png" width="180"> | <img src="screenshots/featured.png" width="180"> |
-
+| <img width="180" alt="Login" src="https://github.com/user-attachments/assets/4582a5c1-f3b7-45aa-97c7-f70aa8f9ca10" /> | <img width="180" alt="Dashboard" src="https://github.com/user-attachments/assets/acc3cb81-9ed5-4b95-bb6e-14ce19eab855" /> | <img width="180" alt="My Products" src="https://github.com/user-attachments/assets/0e1d447a-9856-49c4-b2e9-09163af77fa1" /> | <img width="180" alt="Featured" src="https://github.com/user-attachments/assets/4bea721e-e053-4318-a1aa-56a3899d614b" /> |
 ## How the two apps connect
 Both apps use the same Firebase project:
 - **Authentication** for seller and buyer accounts
@@ -27,13 +26,6 @@ only the owner can edit or delete it.
 
 ## Tech Stack
 Java · Android Studio · Firebase Authentication · Cloud Firestore · RecyclerView
-
-## Run it yourself
-1. Clone the repo and open it in Android Studio.
-2. Create a Firebase project, add an Android app with package name `com.example.myapplication`,
-   and place its `google-services.json` in the `app/` folder.
-3. Enable **Email/Password** sign-in and create a **Cloud Firestore** database.
-4. Run the app on an emulator or device.
 
 ## Roadmap
 - Order management for sellers (accept, prepare, complete)
